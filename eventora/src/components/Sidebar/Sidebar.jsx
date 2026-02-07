@@ -91,11 +91,11 @@ function Sidebar() {
           <p className="footer-text">
             © 2025 Eventora<br />
             <a
-              href="https://github.com/MeshachDev"
+              href="https://github.com/Jasss-Tech"
               target="_blank"
               rel="noopener noreferrer"
             >
-              Meshach <img height="14" src={githubIcon} alt="GitHub" />
+              Jason <img height="14" src={githubIcon} alt="GitHub" />
             </a>
           </p>
         )}
