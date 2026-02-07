@@ -1,0 +1,87 @@
+.edit-event-page {
+  display: flex;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.edit-card {
+  background: #ffffff;
+  width: 100%;
+  max-width: 900px;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+}
+
+.edit-title {
+  margin-bottom: 1.5rem;
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+
+.edit-form label {
+  font-weight: 500;
+  margin-bottom: 0.3rem;
+  display: block;
+}
+
+.edit-form input {
+  width: 100%;
+  padding: 0.65rem 0.75rem;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-size: 0.95rem;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.2rem;
+}
+
+.form-grid .full {
+  grid-column: span 2;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.btn-cancel {
+  background: #e5e7eb;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn-save {
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  padding: 0.6rem 1.4rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn-save:disabled {
+  opacity: 0.6;
+}
+
+.error-text {
+  color: #dc2626;
+  margin-top: 0.8rem;
+}
+
+.page-status {
+  padding: 2rem;
+  font-size: 1.1rem;
+}
+.edit-bg {
+  min-height: 100vh;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #020617, #0f172a);
+}

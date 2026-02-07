@@ -1,0 +1,79 @@
+.users-page {
+  min-height: 100vh;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #020617, #0f172a);
+  color: #fff;
+  max-width: 900px;
+  margin: auto;
+}
+
+.users-page h1 {
+  margin-bottom: 20px;
+}
+
+.user-form {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr) auto;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.user-form input,
+.user-form select {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+}
+
+.user-form button {
+  background: #4f46e5;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 14px;
+  cursor: pointer;
+}
+
+.users-list {
+  display: grid;
+  gap: 14px;
+}
+
+.user-card {
+  background: rgba(255, 255, 255, 0.07);
+  backdrop-filter: blur(12px);
+  border-radius: 14px;
+  padding: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.35);
+}
+
+.user-card p {
+  margin: 4px 0;
+  opacity: 0.85;
+}
+
+.role {
+  font-size: 0.85rem;
+  opacity: 0.75;
+}
+
+.actions button {
+  margin-left: 8px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+.actions .danger {
+  background: #dc2626;
+  color: white;
+}
+
+.empty {
+  text-align: center;
+  opacity: 0.7;
+}

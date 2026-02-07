@@ -1,0 +1,168 @@
+/* ---------- SIDEBAR BASE ---------- */
+.glass-sidebar {
+  width: 240px;
+  height: 100vh;
+  background: var(--sidebar-bg, #ffffff);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1rem;
+  transition: width 0.25s ease;
+  box-shadow: 4px 0 15px rgba(0,0,0,0.06);
+}
+
+.glass-sidebar.collapsed {
+  width: 80px;
+}
+
+/* ---------- HEADER ---------- */
+.sidebar-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.eventora {
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+.collapse-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* ---------- ROLE BADGE ---------- */
+.role-pill {
+  margin: 0.8rem 0;
+  padding: 0.35rem;
+  text-align: center;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: white;
+}
+
+.role-pill.super {
+  background: #16a34a;
+}
+
+.role-pill.admin {
+  background: #2563eb;
+}
+
+/* ---------- MENU ---------- */
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  padding: 0.6rem;
+  border-radius: 10px;
+  text-decoration: none;
+  color: #111827;
+  transition: background 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* ACTIVE GLOW */
+.nav-item.active {
+  background: linear-gradient(135deg, #2563eb, #4f46e5);
+  color: white;
+  box-shadow: 0 0 12px rgba(79,70,229,0.7);
+}
+
+/* DISABLED */
+.nav-item.disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* ---------- FOOTER ---------- */
+.sidebar-footer {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.theme-btn,
+.logout-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.5rem;
+  border-radius: 8px;
+}
+
+.logout-btn {
+  color: #dc2626;
+}
+
+.footer-text {
+  font-size: 0.7rem;
+  color: #6b7280;
+  text-align: center;
+}
+
+/* ---------- DARK MODE ---------- */
+body.dark {
+  --sidebar-bg: #020617;
+  background: #020617;
+  color: #e5e7eb;
+}
+
+body.dark .nav-item {
+  color: #e5e7eb;
+}
+
+body.dark .nav-item.active {
+  box-shadow: 0 0 14px rgba(56,189,248,0.8);
+}
+
+.sidebar-search {
+  padding: 0.45rem;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  margin: 0.6rem 0;
+  font-size: 0.85rem;
+}
+.app-shell {
+  display: flex;
+  width: 100%;
+  min-height: 100vh;
+  background: transparent;
+}
+
+.app-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background: transparent;
+}
+
+.app-content {
+  flex: 1;
+  display: flex;
+  align-items: center;      /* 🔥 FIXES half-dark issue */
+  justify-content: center;  /* 🔥 centers Add Event card */
+  padding: 40px;
+}
+.sidebar {
+  background: transparent !important;
+  color: #ffffff;
+}
+
+.sidebar * {
+  background-color: transparent !important;
+}
+.sidebar {
+  background: linear-gradient(180deg, #020617, #020617);
+}

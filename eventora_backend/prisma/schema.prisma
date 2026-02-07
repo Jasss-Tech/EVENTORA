@@ -1,0 +1,63 @@
+generator client {
+  provider = "prisma-client-js"
+  binaryTargets = ["native", "windows"]
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Role {
+  SUPER_ADMIN
+  MANAGER
+}
+
+model User {
+  id        Int      @id @default(autoincrement())
+  name      String
+  email     String   @unique
+  password  String
+  role      Role
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  events    Event[]  @relation("UserEvents")
+  logs      Log[]    @relation("UserLogs")
+}
+
+model Society {
+  id        Int      @id @default(autoincrement())
+  name      String   @unique
+  events    Event[]
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model Event {
+  id          Int      @id @default(autoincrement())
+  name        String
+  date        DateTime
+  time        String
+  location    String
+  revenue     Float
+  expense     Float
+  profit      Float
+  image       String?
+  societyId   Int?
+  society     Society? @relation(fields: [societyId], references: [id])
+  createdById Int
+  createdBy   User     @relation("UserEvents", fields: [createdById], references: [id])
+  logs        Log[]    @relation("EventLogs")
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
+
+model Log {
+  id        Int      @id @default(autoincrement())
+  userId    Int
+  user      User     @relation("UserLogs", fields: [userId], references: [id])
+  eventId   Int?
+  event     Event?   @relation("EventLogs", fields: [eventId], references: [id])
+  action    String
+  createdAt DateTime @default(now())
+}

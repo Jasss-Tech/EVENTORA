@@ -1,0 +1,12 @@
+Revenue : divisions 
+
+ML model for optimal events with dates and revenue 
+
+centralized domain for all societies 
+
+hosting cost - funding 
+
+Dashboard with graphical feed 
+
+Log downloadable 
+
